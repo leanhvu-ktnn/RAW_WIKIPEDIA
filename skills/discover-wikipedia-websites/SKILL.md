@@ -6,6 +6,7 @@ metadata:
   type: skill
   version: "0.1.0-draft"
   status: candidate
+ma: RAW-SK-0080
 ---
 
 # discover-wikipedia-websites

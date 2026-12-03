@@ -5,6 +5,7 @@ metadata:
   okf_version: "0.2"
   type: skill
   version: "0.3.1"
+ma: RAW-SK-0079
 ---
 
 # crawl-wikipedia-diaban

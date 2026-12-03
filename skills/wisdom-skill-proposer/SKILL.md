@@ -5,6 +5,7 @@ metadata:
   okf_version: "0.2"
   type: skill
   version: "0.1.0"
+ma: RAW-SK-0086
 ---
 
 # wisdom-skill-proposer
