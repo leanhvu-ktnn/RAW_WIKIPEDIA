@@ -1,0 +1,79 @@
+{
+ "kho": "WIKIPEDIA",
+ "ma_nguon": "RAW-NG-0007",
+ "ma_kho": "RAW-KHO-0007",
+ "bat": false,
+ "thu_tu": 90,
+ "timeout_giay": 1800,
+ "cap_nhat": {
+  "that": [
+   "{python}",
+   "-I",
+   "scripts/wikipedia_cap_nhat.py",
+   "cap-nhat",
+   "--cau-hinh-dir",
+   "/Users/developer1/RAW/context/nguon-cau-hinh",
+   "--kho",
+   "WIKIPEDIA",
+   "--ghi",
+   "--limit",
+   "50"
+  ],
+  "thu": [
+   "{python}",
+   "-I",
+   "scripts/wikipedia_cap_nhat.py",
+   "cap-nhat",
+   "--cau-hinh-dir",
+   "/Users/developer1/RAW/context/nguon-cau-hinh",
+   "--kho",
+   "WIKIPEDIA",
+   "--limit",
+   "10"
+  ]
+ },
+ "lui": [
+  "{python}",
+  "-I",
+  "scripts/wikipedia_cap_nhat.py",
+  "lui",
+  "--cau-hinh-dir",
+  "/Users/developer1/RAW/context/nguon-cau-hinh",
+  "--kho",
+  "WIKIPEDIA",
+  "--ghi",
+  "--limit",
+  "5"
+ ],
+ "ra_soat": [
+  "{python}",
+  "-I",
+  "scripts/wikipedia_cap_nhat.py",
+  "ra-soat",
+  "--cau-hinh-dir",
+  "/Users/developer1/RAW/context/nguon-cau-hinh",
+  "--kho",
+  "WIKIPEDIA",
+  "--ghi"
+ ],
+ "wikipedia": {
+  "goc": "https://vi.wikipedia.org",
+  "mien": [
+   "vi.wikipedia.org"
+  ],
+  "api_duong": "/w/api.php",
+  "user_agent": "RAW-WIKIPEDIA-capnhat/1.0 (+https://github.com/leanhvu-ktnn/RAW_WIKIPEDIA)",
+  "nhip_giay": 5,
+  "bang_trang": "/Users/developer1/RAW/WIKIPEDIA/context/bang-trang.tsv",
+  "thu_muc_ra": "/Users/developer1/RAW/WIKIPEDIA/_sync/ban-sua",
+  "so": "/Users/developer1/RAW/WIKIPEDIA/_sync/so-cap-nhat.jsonl",
+  "yeu_cau_lui": "/Users/developer1/RAW/WIKIPEDIA/_sync/yeu-cau-lui.tsv",
+  "hang_bo_sung": "/Users/developer1/RAW/WIKIPEDIA/_sync/hang-bo-sung.tsv",
+  "so_ra_soat": "/Users/developer1/RAW/WIKIPEDIA/_sync/so-ra-soat.jsonl",
+  "ty_le_mau": 0.02,
+  "ngay_gan": 30,
+  "dung_flag": [
+   "/Users/developer1/RAW/WIKIPEDIA/_sync/dung.flag"
+  ]
+ }
+}
