@@ -3,8 +3,8 @@
 NGUON: CHEP tu tests/plugin/test_plugin.py cua hethongphapluat (khung HTPL sha16 e8014c8dc96bf429; khung goc vbpl-vn
 586fbcf28b5f9fb3), khong dung khung chung. Kho WIKIPEDIA ghim sha16 khung nguon rieng: e8014c8d (thu Hethong 87ea27ac muc 4).
 Doi so voi khung HTPL: (1) ma dinh danh kho nay: nguon RAW-NG-0007, kho RAW-KHO-0007, ten kho WIKIPEDIA
-(MA_NGUON_KY_VONG/MA_KHO_KY_VONG/TEN_KHO_KY_VONG); (2) NGOAI_LE_SKILL de trong: moi skill duoi skills/ phai co ma RAW-SK
-va nut khop (khong con ngoai le wiki-maintainer, wisdom-skill-proposer); (3) ten kho trong chu thich. Phan con lai giu nguyen.
+(MA_NGUON_KY_VONG/MA_KHO_KY_VONG/TEN_KHO_KY_VONG); (2) NGOAI_LE_SKILL gom 7 skill Gia Lai/tinh/INF (R0 21:07 03/12, RAW-QD-0302); moi skill khac duoi skills/ phai co ma RAW-SK
+va nut khop (khong co ngoai le nao khac); (3) ten kho trong chu thich. Phan con lai giu nguyen.
 
 Chay:  python3 -I tests/plugin/test_plugin.py [--kho DUONG] [--nut-dir DUONG] [--bo-qua-sha16]
                                              [--may-cap-nhat TEP] [--schema TEP] [--claude LENH]
@@ -28,8 +28,8 @@ CAM_O_GOC = ("agents", "hooks", ".mcp.json", ".claude-plugin")
 TRANG_KHUNG_CHUNG = {"ra_soat_bo_sung.py"}
 RE_TOOLS = re.compile(r"(?:/Users/[^/\s\"']+|~|\$HOME)?/RAW/context/tools/([A-Za-z0-9_.\-]+)|~/RAW/context/tools/([A-Za-z0-9_.\-]+)")
 # Skill chung nhieu kho, chua co nut RAW-SK (ngoai le ghi ro ten; skill la khac -> ca 4 hong)
-NGOAI_LE_SKILL = ()
-NGOAI_LE_SKILL_LY_DO = "khong co ngoai le"
+NGOAI_LE_SKILL = ("collect-gialai-commune-leadership", "collect-gialai-provincial-system", "collect-provincial-office-holders", "discover-provincial-organization-tree", "normalize-raw-markdown", "receive-inf-request", "verify-wikipedia-query")
+NGOAI_LE_SKILL_LY_DO = "chưa theo dõi git, ngoài nguồn Wikipedia (Gia Lai/tỉnh/INF), không cấp mã theo RAW-QD-0302"
 MA_NGUON_KY_VONG = "RAW-NG-0007"
 MA_KHO_KY_VONG = "RAW-KHO-0007"
 TEN_KHO_KY_VONG = "WIKIPEDIA"
